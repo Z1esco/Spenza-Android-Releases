@@ -1,3 +1,57 @@
+<div align="center">
+
+# 📱 Spenza for Android
+
+### Official signed Android APK distribution and integrity information.
+
+**Downloads-only repository for approved signed Spenza Android releases, not application source code.**
+
+![Project](https://img.shields.io/badge/project-Spenza-Android-Releases-2563eb) ![Stack](https://img.shields.io/badge/stack-Android%2520%25C2%25B7%2520Signed%2520APKs%2520%25C2%25B7%2520Release%2520checksums-334155)
+
+[Why this project?](#why-this-project) · [Quick start](#quick-start) · [Requirements](#requirements) · [Safety](#safety-first) · [Full guide](#detailed-guide)
+
+</div>
+
+---
+
+## Why this project?
+
+Downloads-only repository for approved signed Spenza Android releases, not application source code.
+
+## Quick start
+
+Download from https://s-penza.app/download, then verify the APK SHA-256 against the published release metadata below.
+
+### Requirements
+
+Android 7.0+ for supported APKs; SHA-256 tool for verifying downloads
+
+## Safety first
+
+Keep Play Protect enabled. Confirm package, signing identity and checksum before installing. Do not treat an APK as safe solely because it is signed.
+
+## Help
+
+<details>
+<summary><b>📖 Where is the full setup and feature documentation?</b></summary>
+
+See the detailed guide below. Its existing commands and technical details are retained for continuity.
+
+</details>
+
+<details>
+<summary><b>🧰 What does this repository include?</b></summary>
+
+The detailed guide describes the current components, commands, project structure and documented limitations.
+
+</details>
+
+## Project layout
+
+See the detailed guide below for the original repository-specific structure and file references.
+
+## Detailed guide
+
 # Spenza for Android
 
 Spenza is a Malaysia-first personal finance app for tracking MYR spending, managing budgets and understanding everyday money. Founded in June 2026 by Ahmad Zulhilmi.
